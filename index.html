@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Palm Hotel — A Refined Stay. An Exceptional Experience.</title>
+  <meta
+    name="description"
+    content="Royal Palm Hotel demonstration concept: a contemporary British luxury hotel website showcasing refined accommodation, dining, bar, and hospitality."
+  />
+  <meta name="theme-color" content="#0a120f" />
+
+  <!-- Open Graph (demo metadata) -->
+  <meta property="og:title" content="Royal Palm Hotel — A Refined Stay. An Exceptional Experience." />
+  <meta
+    property="og:description"
+    content="Explore the rooms, restaurant, bar, and architectural story of Royal Palm Hotel (demonstration concept)."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/web/hero-exterior.webp" />
+
+  <!-- Typography: Editorial Serif + Clean Sans-Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="sr-only" href="#introduction">Skip to main content</a>
+
+  <!-- ── Loading Screen ──────────────────────────────────────────────── -->
+  <div id="loader" role="status" aria-live="polite" aria-label="Loading Royal Palm Hotel">
+    <div class="loader-monogram" aria-hidden="true"><span>RP</span></div>
+    <div class="mark">Royal Palm Hotel</div>
+    <div class="bar"><i id="loadbar"></i></div>
+    <div class="loader-note">Preparing experience</div>
+  </div>
+
+  <!-- ── Persistent Navigation ───────────────────────────────────────── -->
+  <header id="brandnav">
+    <a class="nav-brand" href="#top" aria-label="Royal Palm Hotel Home">
+      <span class="crest" aria-hidden="true">RP</span>
+      <span>Royal Palm</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#introduction">Hotel</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#restaurant">Restaurant</a>
+      <a href="#bar">Bar</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#location">Location</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="nav-cta" href="#enquiry">Enquire</a>
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav id="mobile-menu" aria-label="Mobile navigation">
+    <a href="#introduction">Hotel</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#restaurant">Restaurant</a>
+    <a href="#bar">Bar</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#location">Location</a>
+    <a class="mobile-cta" href="#enquiry">Booking Enquiry</a>
+  </nav>
+
+  <main id="top">
+    <!-- ── HERO: Scroll-Driven Cinematic Film Stage ──────────────────── -->
+    <section id="track" aria-label="Royal Palm Hotel cinematic film">
+      <div id="stage">
+        <canvas id="film" aria-hidden="true"></canvas>
+        <div id="vignette" aria-hidden="true"></div>
+
+        <!-- Chapter 01 — Opening Hero (0.000) -->
+        <div class="caption cap-center interactive" data-in="-0.05" data-hold="0.025" data-out="0.145">
+          <span class="eyebrow">Royal Palm Hotel</span>
+          <h1>A Refined Stay.<br /><span class="gold">An Exceptional Experience.</span></h1>
+          <p>
+            Contemporary British comfort, quiet architecture, and attentive hospitality — a
+            demonstration showcase for a distinguished UK hotel stay.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#rooms">Explore Our Rooms</a>
+            <a class="btn btn-outline" href="#introduction">Discover the Hotel</a>
+          </div>
+        </div>
+
+        <!-- Chapter 02 — Entrance Gallery (starts at 0.164) -->
+        <div class="caption cap-left" data-in="0.175" data-hold="0.24" data-out="0.308">
+          <span class="eyebrow">The Arrival</span>
+          <h2>An unhurried<br /><span class="gold">welcome.</span></h2>
+          <p>Warm limestone, deep forest panelling, and quiet symmetry from the very first step inside.</p>
+        </div>
+
+        <!-- Chapter 03 — Grand Suite (starts at 0.328) -->
+        <div class="caption cap-right" data-in="0.34" data-hold="0.405" data-out="0.472">
+          <span class="eyebrow">Accommodation</span>
+          <h2>Crafted for<br /><span class="gold">stillness.</span></h2>
+          <p>Restful suites dressed in warm ivory linen, brushed champagne brass, and soft daylight.</p>
+        </div>
+
+        <!-- Chapter 04 — Cottage Rooms (starts at 0.492) -->
+        <div class="caption cap-left" data-in="0.505" data-hold="0.57" data-out="0.638">
+          <span class="eyebrow">The Grounds</span>
+          <h2>Private garden<br /><span class="gold">sanctuary.</span></h2>
+          <p>Secluded stone cottage accommodation tucked beside manicured evergreen pathways.</p>
+        </div>
+
+        <!-- Chapter 05 — Dining Atmosphere (starts at 0.656) -->
+        <div class="caption cap-right" data-in="0.67" data-hold="0.735" data-out="0.802">
+          <span class="eyebrow">Dining</span>
+          <h2>The pleasure of<br /><span class="gold">the table.</span></h2>
+          <p>Warm candlelight, pressed ivory linen, and understated evening hospitality.</p>
+        </div>
+
+        <!-- Chapter 06 — Evening Bar / Closing Hero (starts at 0.820) -->
+        <div class="caption cap-bottom" data-in="0.835" data-hold="0.93" data-out="1.10">
+          <span class="eyebrow">Royal Palm Hotel</span>
+          <h2>Every detail,<br /><span class="gold">considered.</span></h2>
+          <p>Discover our rooms, dining atmosphere, and evening bar below.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#rooms">Explore Our Rooms</a>
+            <a class="btn btn-outline" href="#enquiry">Make an Enquiry</a>
+          </div>
+        </div>
+
+        <div id="film-progress" aria-hidden="true">
+          <div class="rail"><i></i></div>
+          <span class="pct">00%</span>
+        </div>
+
+        <nav id="chapter-rail" aria-label="Film chapters">
+          <button class="chapter-btn active" type="button" data-seek="0.000" aria-label="Chapter 1: Hotel Arrival">
+            <span>01</span><span class="ch-label">Arrival</span>
+          </button>
+          <button class="chapter-btn" type="button" data-seek="0.180" aria-label="Chapter 2: Grand Entrance">
+            <span>02</span><span class="ch-label">Entrance</span>
+          </button>
+          <button class="chapter-btn" type="button" data-seek="0.345" aria-label="Chapter 3: Accommodation">
+            <span>03</span><span class="ch-label">Suites</span>
+          </button>
+          <button class="chapter-btn" type="button" data-seek="0.510" aria-label="Chapter 4: Cottage Rooms">
+            <span>04</span><span class="ch-label">Cottages</span>
+          </button>
+          <button class="chapter-btn" type="button" data-seek="0.675" aria-label="Chapter 5: Restaurant">
+            <span>05</span><span class="ch-label">Dining</span>
+          </button>
+          <button class="chapter-btn" type="button" data-seek="0.860" aria-label="Chapter 6: Evening Bar">
+            <span>06</span><span class="ch-label">Bar</span>
+          </button>
+        </nav>
+
+        <div id="stage-status" role="status" aria-live="polite"></div>
+
+        <div id="film-bar" aria-hidden="true"><i></i></div>
+
+        <div id="scroll-cue" aria-hidden="true">Scroll to explore</div>
+      </div>
+    </section>
+
+    <!-- ── A. Introduction ───────────────────────────────────────────── -->
+    <section id="introduction" class="section section-ivory" aria-labelledby="intro-heading">
+      <div class="container">
+        <div class="split">
+          <div data-reveal>
+            <span class="kicker">Introduction</span>
+            <h2 id="intro-heading" class="section-title">
+              Quiet poise in every corner of the house.
+            </h2>
+            <p class="section-lead">
+              Royal Palm Hotel is designed as a sanctuary of understated British luxury — where
+              warm Bath-style limestone, manicured gardens, and calm interiors invite unhurried
+              rest. Whether travelling for leisure or business, guests are met with warmth,
+              discretion, and effortless comfort.
+            </p>
+            <span class="demo-pill">Demo Identity — Final Hotel Details Pending</span>
+
+            <div class="intro-pillars">
+              <div class="intro-pillar">
+                <strong>Accommodation</strong>
+                <span>Seven distinct room categories designed for restful stays.</span>
+              </div>
+              <div class="intro-pillar">
+                <strong>Dining &amp; Bar</strong>
+                <span>Intimate evening atmospheres shaped by warm light and care.</span>
+              </div>
+              <div class="intro-pillar">
+                <strong>Hospitality</strong>
+                <span>Attentive, personal service tailored to each guest.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="media-frame" data-reveal>
+            <img
+              src="assets/web/intro-courtyard.webp"
+              alt="Quiet stone courtyard at Royal Palm Hotel with clipped boxwood planters and limestone facade"
+              loading="lazy"
+              width="1600"
+              height="900"
+              data-parallax
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── B. Rooms & Accommodation ──────────────────────────────────── -->
+    <section id="rooms" class="section section-dark" aria-labelledby="rooms-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div data-reveal>
+            <span class="kicker">Rooms &amp; Accommodation</span>
+            <h2 id="rooms-heading" class="section-title">Restful spaces, thoughtfully composed.</h2>
+            <p class="section-lead">
+              From our signature Grand Suite to secluded Cottage Rooms and serene solo retreats,
+              every category reflects a cohesive palette of deep forest green, warm ivory, and
+              champagne gold.
+            </p>
+          </div>
+          <span class="demo-pill" data-reveal>Demo Descriptions — Rates &amp; Sizes Not Confirmed</span>
+        </div>
+
+        <div class="rooms-grid">
+          <!-- 1. Grand Suite -->
+          <article class="room-card">
+            <div class="room-media">
+              <span class="room-index">01</span>
+              <img
+                src="assets/web/room-grand-suite.webp"
+                alt="Grand Suite with deep forest-green panelling, king bed, and bay window seating"
+                loading="lazy"
+                width="1600"
+                height="900"
+              />
+            </div>
+            <div class="room-body">
+              <h3>Grand Suite</h3>
+              <p>
+                A signature demonstration suite blending deep forest-green panelling, crisp ivory
+                Belgian linen, and a sunlit lounge corner overlooking the grounds.
+              </p>
+              <ul class="room-features">
+                <li>King bed</li>
+                <li>Lounge seating</li>
+                <li>En-suite bathroom</li>
+              </ul>
+              <div class="room-footer">
+                <span class="room-note">Demo details</span>
+                <button class="btn-link" type="button" data-room-open="Grand Suite">
+                  Explore Room <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Cottage Rooms -->
+          <article class="room-card">
+            <div class="room-media">
+              <span class="room-index">02</span>
+              <img
+                src="assets/web/room-cottage-rooms.webp"
+                alt="Cottage Rooms with honey-limestone exterior and winding stone garden path at dusk"
+                loading="lazy"
+                width="1600"
+                height="900"
+              />
+            </div>
+            <div class="room-body">
+              <h3>Cottage Rooms</h3>
+              <p>
+                Secluded stone accommodation set beside manicured evergreen paths, offering quiet
+                privacy and direct garden-side charm.
+              </p>
+              <ul class="room-features">
+                <li>Garden setting</li>
+                <li>Private entrance</li>
+                <li>En-suite bathroom</li>
+              </ul>
+              <div class="room-footer">
+                <span class="room-note">Demo details</span>
+                <button class="btn-link" type="button" data-room-open="Cottage Rooms">
+                  Explore Room <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Business King -->
+          <article class="room-card">
+            <div class="room-media">
+              <span class="room-index">03</span>
+              <img
+                src="assets/web/room-business-king.webp"
+                alt="Business King room with fluted walnut headboard and writing desk by tall window"
+                loading="lazy"
+                width="1600"
+                height="900"
+              />
+            </div>
+            <div class="room-body">
+              <h3>Business King</h3>
+              <p>
+                Tailored for focused stays, pairing a restful king bed with a calm smoked-walnut
+                writing desk set beside natural daylight.
+              </p>
+              <ul class="room-features">
+                <li>King bed</li>
+                <li>Writing desk</li>
+                <li>En-suite bathroom</li>
+              </ul>
+              <div class="room-footer">
+                <span class="room-note">Demo details</span>
+                <button class="btn-link" type="button" data-room-open="Business King">
+                  Explore Room <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. King Bed Suite -->
+          <article class="room-card">
+            <div class="room-media">
+              <span class="room-index">04</span>
+              <img
+                src="assets/web/room-king-bed-suite.webp"
+                alt="King Bed Suite with upholstered headboard, pendant lamps, and arched window lounge"
+                loading="lazy"
+                width="1600"
+                height="900"
+              />
+            </div>
+            <div class="room-body">
+              <h3>King Bed Suite</h3>
+              <p>
+                An airy suite framed by soft ivory panelling, twin brass pendants, and an open
+                seating area bathed in garden light.
+              </p>
+              <ul class="room-features">
+                <li>King bed</li>
+                <li>Sitting area</li>
+                <li>En-suite bathroom</li>
+              </ul>
+              <div class="room-footer">
+                <span class="room-note">Demo details</span>
+                <button class="btn-link" type="button" data-room-open="King Bed Suite">
+                  Explore Room <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. 2 King Bed Suite -->
+          <article class="room-card">
+            <div class="room-media">
+              <span class="room-index">05</span>
+              <img
+                src="assets/web/room-2-king-bed-suite.webp"
+                alt="2 King Bed Suite featuring two symmetrical king beds and herringbone oak flooring"
+                loading="lazy"
+                width="1600"
+                height="900"
+              />
+            </div>
+            <div class="room-body">
+              <h3>2 King Bed Suite</h3>
+              <p>
+                Balanced and spacious for shared stays, offering two generous king beds arranged in
+                calm architectural symmetry.
+              </p>
+              <ul class="room-features">
+                <li>Two king beds</li>
+                <li>Shared stays</li>
+                <li>En-suite bathroom</li>
+              </ul>
+              <div class="room-footer">
+                <span class="room-note">Demo details</span>
+                <button class="btn-link" type="button" data-room-open="2 King Bed Suite">
+                  Explore Room <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Twin -->
+          <article class="room-card">
+            <div class="room-media">
+              <span class="room-index">06</span>
+              <img
+                src="assets/web/room-twin.webp"
+                alt="Twin guest room with two single beds, forest-green headboards, and brass wall sconces"
+                loading="lazy"
+                width="1600"
+                height="900"
+              />
+            </div>
+            <div class="room-body">
+              <h3>Twin</h3>
+              <p>
+                Refined twin accommodation dressed in crisp linen, deep forest-green wool
+                headboards, and warm bedside lighting.
+              </p>
+              <ul class="room-features">
+                <li>Two single beds</li>
+                <li>Quiet outlook</li>
+                <li>En-suite bathroom</li>
+              </ul>
+              <div class="room-footer">
+                <span class="room-note">Demo details</span>
+                <button class="btn-link" type="button" data-room-open="Twin">
+                  Explore Room <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Single -->
+          <article class="room-card">
+            <div class="room-media">
+              <span class="room-index">07</span>
+              <img
+                src="assets/web/room-single.webp"
+                alt="Boutique Single guest room with single bed and compact walnut writing table"
+                loading="lazy"
+                width="1600"
+                height="900"
+              />
+            </div>
+            <div class="room-body">
+              <h3>Single</h3>
+              <p>
+                An inviting boutique room thoughtfully proportioned for restful solo stays, with
+                warm daylight and a compact writing table.
+              </p>
+              <ul class="room-features">
+                <li>Single bed</li>
+                <li>Writing table</li>
+                <li>En-suite bathroom</li>
+              </ul>
+              <div class="room-footer">
+                <span class="room-note">Demo details</span>
+                <button class="btn-link" type="button" data-room-open="Single">
+                  Explore Room <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── C. Restaurant ─────────────────────────────────────────────── -->
+    <section id="restaurant" class="section section-ivory" aria-labelledby="restaurant-heading">
+      <div class="container">
+        <div class="split">
+          <div data-reveal>
+            <span class="kicker">Restaurant</span>
+            <h2 id="restaurant-heading" class="section-title">
+              Warm light, fine textures, and an unhurried table.
+            </h2>
+            <p class="section-lead">
+              The hotel’s dining room is conceived as a calm, intimate setting for thoughtful
+              British hospitality — pairing curved forest-green velvet banquettes, pressed ivory
+              linen, and glowing brass table lamps with seasonal culinary care.
+            </p>
+
+            <div class="dining-highlights">
+              <div>Intimate evening ambiance designed for relaxed dining.</div>
+              <div>Refined presentation and attentive table service.</div>
+              <div>Official restaurant name, menu, and opening hours to be added.</div>
+            </div>
+
+            <a class="btn btn-dark" href="#enquiry">View Dining</a>
+          </div>
+
+          <div class="dining-visuals" data-reveal>
+            <div class="media-frame">
+              <img
+                src="assets/web/dining-room.webp"
+                alt="Intimate hotel dining room with deep forest-green velvet banquettes and warm brass lamps"
+                loading="lazy"
+                width="1600"
+                height="900"
+                data-parallax
+              />
+            </div>
+            <div class="media-frame secondary">
+              <img
+                src="assets/web/dining-dish.webp"
+                alt="Artfully plated seasonal fine-dining dish on handmade ivory stoneware"
+                loading="lazy"
+                width="1600"
+                height="900"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── D. Bar ────────────────────────────────────────────────────── -->
+    <section id="bar" class="section section-forest bar-stage" aria-labelledby="bar-heading">
+      <div class="container">
+        <div class="split reverse">
+          <div data-reveal>
+            <span class="kicker">The Bar</span>
+            <h2 id="bar-heading" class="section-title">
+              An intimate close to the evening.
+            </h2>
+            <p class="section-lead">
+              Set behind honed dark marble and brushed champagne-brass trim, the hotel bar offers a
+              composed retreat for conversation and quiet reflection — bathed in soft amber light
+              from backlit walnut shelving and frosted-glass pendants.
+            </p>
+            <span class="demo-pill">Demo Copy — Drinks List &amp; Hours Pending</span>
+            <div style="margin-top: 30px;">
+              <a class="btn btn-outline" href="#enquiry">Discover the Bar</a>
+            </div>
+          </div>
+
+          <div class="media-frame" data-reveal>
+            <img
+              src="assets/web/bar-interior.webp"
+              alt="Moody hotel bar featuring dark marble counter, velvet stools, and backlit amber shelves"
+              loading="lazy"
+              width="1600"
+              height="900"
+              data-parallax
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── E. Gallery ────────────────────────────────────────────────── -->
+    <section id="gallery" class="section section-dark" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div data-reveal>
+            <span class="kicker">Gallery</span>
+            <h2 id="gallery-heading" class="section-title">Architecture, light, and detail.</h2>
+            <p class="section-lead">
+              A curated visual preview across the exterior grounds, reception gallery, rooms,
+              dining room, bar, and interior craftsmanship. Select any image to view larger.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <button
+            class="gallery-item g-span-7"
+            type="button"
+            data-reveal
+            data-full="assets/web/hero-exterior.webp"
+            data-caption="Exterior — Golden-Dusk Arrival"
+          >
+            <img
+              src="assets/web/hero-exterior.webp"
+              alt="Royal Palm Hotel limestone exterior illuminated at golden dusk"
+              loading="lazy"
+              width="1600"
+              height="900"
+            />
+            <span class="g-cap">Exterior — Arrival</span>
+          </button>
+
+          <button
+            class="gallery-item g-span-5"
+            type="button"
+            data-reveal
+            data-full="assets/web/ref-lobby.webp"
+            data-caption="Interiors — Reception Gallery"
+          >
+            <img
+              src="assets/web/ref-lobby.webp"
+              alt="Reception gallery with limestone walls, deep green panelling, and oak herringbone floor"
+              loading="lazy"
+              width="1600"
+              height="900"
+            />
+            <span class="g-cap">Reception Gallery</span>
+          </button>
+
+          <button
+            class="gallery-item g-span-4"
+            type="button"
+            data-reveal
+            data-full="assets/web/room-grand-suite.webp"
+            data-caption="Accommodation — Grand Suite"
+          >
+            <img
+              src="assets/web/room-grand-suite.webp"
+              alt="Grand Suite interior view with bay window"
+              loading="lazy"
+              width="1600"
+              height="900"
+            />
+            <span class="g-cap">Grand Suite</span>
+          </button>
+
+          <button
+            class="gallery-item g-span-4"
+            type="button"
+            data-reveal
+            data-full="assets/web/dining-room.webp"
+            data-caption="Dining — Evening Atmosphere"
+          >
+            <img
+              src="assets/web/dining-room.webp"
+              alt="Evening dining room with forest velvet banquettes and table lamps"
+              loading="lazy"
+              width="1600"
+              height="900"
+            />
+            <span class="g-cap">Dining Room</span>
+          </button>
+
+          <button
+            class="gallery-item g-span-4"
+            type="button"
+            data-reveal
+            data-full="assets/web/bar-interior.webp"
+            data-caption="The Bar — Warm Ambient Lighting"
+          >
+            <img
+              src="assets/web/bar-interior.webp"
+              alt="Hotel bar counter with amber shelving glow"
+              loading="lazy"
+              width="1600"
+              height="900"
+            />
+            <span class="g-cap">The Bar</span>
+          </button>
+
+          <button
+            class="gallery-item g-span-6"
+            type="button"
+            data-reveal
+            data-full="assets/web/detail-architecture.webp"
+            data-caption="Craft — Forest Lacquer, Limestone & Brass"
+          >
+            <img
+              src="assets/web/detail-architecture.webp"
+              alt="Architectural detail of forest-green panelling, limestone plinth, brass plate, and oak flooring"
+              loading="lazy"
+              width="1600"
+              height="900"
+            />
+            <span class="g-cap">Interior Details</span>
+          </button>
+
+          <button
+            class="gallery-item g-span-6"
+            type="button"
+            data-reveal
+            data-full="assets/web/intro-courtyard.webp"
+            data-caption="Grounds — Limestone Courtyard"
+          >
+            <img
+              src="assets/web/intro-courtyard.webp"
+              alt="Private limestone courtyard bordered by clipped boxwood planters"
+              loading="lazy"
+              width="1600"
+              height="900"
+            />
+            <span class="g-cap">Limestone Courtyard</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── F. Location ───────────────────────────────────────────────── -->
+    <section id="location" class="section section-ivory" aria-labelledby="location-heading">
+      <div class="container">
+        <div class="split">
+          <div data-reveal>
+            <span class="kicker">Location</span>
+            <h2 id="location-heading" class="section-title">United Kingdom.</h2>
+            <p class="section-lead">
+              This demonstration website is prepared for a UK-based hotel. Exact property address,
+              postcode, directions, and nearby points of interest will be added once the final
+              business details are supplied.
+            </p>
+
+            <div class="location-meta">
+              <div class="location-meta-row">
+                <span>Region</span>
+                <span>United Kingdom (placeholder)</span>
+              </div>
+              <div class="location-meta-row">
+                <span>Street Address</span>
+                <span>To be confirmed upon launch</span>
+              </div>
+              <div class="location-meta-row">
+                <span>Map Integration</span>
+                <span>Ready for Google Maps embed</span>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="location-map-frame"
+            data-reveal
+            data-map-slot="google-maps-embed"
+            aria-label="Placeholder for future Google Maps embed"
+          >
+            <div class="location-pin" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"></path>
+                <circle cx="12" cy="10" r="2.5"></circle>
+              </svg>
+            </div>
+            <h3>Interactive Map Placeholder</h3>
+            <p>
+              No address or map pin has been invented for this demo. Replace this container with
+              the official Google Maps iframe once the hotel location is confirmed.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── G. Contact & Booking Enquiry ──────────────────────────────── -->
+    <section id="enquiry" class="section section-dark" aria-labelledby="enquiry-heading">
+      <div class="container">
+        <div class="enquiry-layout">
+          <div data-reveal>
+            <span class="kicker">Contact &amp; Booking Enquiry</span>
+            <h2 id="enquiry-heading" class="section-title">Plan your stay.</h2>
+            <p class="section-lead">
+              Preview our guest enquiry experience below. Select a room category, preferred dates,
+              and party size to test validation.
+            </p>
+            <span class="demo-pill">Frontend Demo Only — No Real Submission</span>
+
+            <div class="enquiry-info-list">
+              <div class="enquiry-info-item">
+                <small>Telephone</small>
+                <span>Placeholder — Real UK number to be provided</span>
+              </div>
+              <div class="enquiry-info-item">
+                <small>Email</small>
+                <span>Placeholder — Official reservations email pending</span>
+              </div>
+              <div class="enquiry-info-item">
+                <small>WhatsApp</small>
+                <span>Accessible via the floating button at bottom-right</span>
+              </div>
+            </div>
+          </div>
+
+          <form id="enquiry-form" class="enquiry-form" novalidate data-reveal>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="full-name">Full name *</label>
+                <input id="full-name" name="full-name" type="text" placeholder="e.g. Alex Morgan" required />
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email address *</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-field">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" placeholder="+44 (placeholder)" />
+              </div>
+
+              <div class="form-field">
+                <label for="room-type">Room type *</label>
+                <select id="room-type" name="room-type" required>
+                  <option value="">Select accommodation</option>
+                  <option value="Grand Suite">Grand Suite</option>
+                  <option value="Cottage Rooms">Cottage Rooms</option>
+                  <option value="Business King">Business King</option>
+                  <option value="King Bed Suite">King Bed Suite</option>
+                  <option value="2 King Bed Suite">2 King Bed Suite</option>
+                  <option value="Twin">Twin</option>
+                  <option value="Single">Single</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="check-in">Check-in date</label>
+                <input id="check-in" name="check-in" type="date" />
+              </div>
+
+              <div class="form-field">
+                <label for="check-out">Check-out date</label>
+                <input id="check-out" name="check-out" type="date" />
+              </div>
+
+              <div class="form-field full">
+                <label for="guests">Number of guests</label>
+                <select id="guests" name="guests">
+                  <option value="1">1 guest</option>
+                  <option value="2" selected>2 guests</option>
+                  <option value="3">3 guests</option>
+                  <option value="4">4 guests</option>
+                  <option value="5+">5 or more guests</option>
+                </select>
+              </div>
+
+              <div class="form-field full">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Share any preferred room notes or general enquiries..."
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <p class="form-disclaimer">
+                Demonstration form only. Submitting validates locally and does not send personal data
+                or confirm a reservation.
+              </p>
+              <button class="btn btn-primary" type="submit">Submit Enquiry</button>
+            </div>
+
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── H. Footer ───────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="nav-brand" href="#top">
+            <span class="crest" aria-hidden="true">RP</span>
+            <span>Royal Palm Hotel</span>
+          </a>
+          <p>
+            A refined British luxury hotel website demonstration featuring calm architecture,
+            curated accommodation, dining, and evening hospitality.
+          </p>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#rooms">Rooms</a></li>
+            <li><a href="#restaurant">Restaurant</a></li>
+            <li><a href="#bar">Bar</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#location">Location</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact (Placeholder)</h4>
+          <ul>
+            <li><span class="placeholder-text">United Kingdom</span></li>
+            <li><span class="placeholder-text">Address to be added</span></li>
+            <li><span class="placeholder-text">Telephone placeholder</span></li>
+            <li><span class="placeholder-text">Email placeholder</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Social (Placeholder)</h4>
+          <ul>
+            <li><span class="placeholder-text">Instagram — Pending</span></li>
+            <li><span class="placeholder-text">Facebook — Pending</span></li>
+            <li><span class="placeholder-text">LinkedIn — Pending</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Royal Palm Hotel. Demonstration identity only.</span>
+        <span>All imagery and video generated manually in Google Flow for concept preview.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── Floating WhatsApp Button (Configurable Placeholder) ─────────── -->
+  <a
+    id="whatsapp-btn"
+    class="whatsapp-float"
+    href="https://wa.me/440000000000"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with Royal Palm Hotel on WhatsApp (placeholder number)"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.9 11.9 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.87-9.91 9.87zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"
+      />
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- ── Accessible Room Detail Modal ────────────────────────────────── -->
+  <div id="room-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="room-modal-title">
+    <div class="modal-panel">
+      <button id="room-modal-close" class="modal-close" type="button" aria-label="Close room details">×</button>
+      <div class="room-modal-media">
+        <img id="room-modal-img" src="assets/web/room-grand-suite.webp" alt="" />
+      </div>
+      <div class="room-modal-body">
+        <span class="kicker">Accommodation Preview</span>
+        <h3 id="room-modal-title">Room Name</h3>
+        <p id="room-modal-summary"></p>
+        <ul id="room-modal-features" class="room-features"></ul>
+        <p id="room-modal-note" style="font-size:12px; color:rgba(246,241,231,0.52);"></p>
+        <button id="room-modal-enquire" class="btn btn-primary" type="button">Enquire About This Room</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Accessible Gallery Lightbox ─────────────────────────────────── -->
+  <div id="lightbox" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Image gallery viewer">
+    <div class="modal-panel lightbox-panel">
+      <button id="lightbox-close" class="modal-close" type="button" aria-label="Close image viewer">×</button>
+      <div class="lightbox-stage">
+        <button id="lightbox-prev" class="lightbox-nav lightbox-prev" type="button" aria-label="Previous image">‹</button>
+        <img id="lightbox-img" src="assets/web/hero-exterior.webp" alt="" />
+        <button id="lightbox-next" class="lightbox-nav lightbox-next" type="button" aria-label="Next image">›</button>
+      </div>
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- GSAP & ScrollTrigger (gracefully degrades if offline) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
